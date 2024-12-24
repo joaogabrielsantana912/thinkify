@@ -67,7 +67,10 @@ const LastMonthActivity = () => {
 
   return (
     <div>
-      <Typography variant="h6" sx={{ m: "0", textAlign: "center" }}>
+      <Typography
+        variant="h6"
+        sx={{ m: "0", textAlign: "center", color: "inherit" }}
+      >
         Last Month User Activity
       </Typography>
       <ResponsiveContainer width="100%" height={200}>
